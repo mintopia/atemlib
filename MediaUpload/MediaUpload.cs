@@ -1,4 +1,4 @@
-﻿using SwitcherLib;
+using SwitcherLib;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -85,7 +85,7 @@ namespace MediaUpload
                     case "--name":
                     case "/n":
                     case "/name":
-                        if (index < args.Length)
+                        if (index + 1 < args.Length)
                         {
                             name = args[index + 1];
                             index++;
