@@ -1,10 +1,17 @@
-/Release
-/SwitcherLib/bin/
-/MediaPool/bin/
-/MediaUpload/bin
-/SwitcherLib/obj
-/MediaPool/obj
-/MediaUpload/obj
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Ll]og/
 /packages
-/*.suo
-/.suo
+
+# Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+
+# NuGet
+*.nupkg

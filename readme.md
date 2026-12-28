@@ -99,6 +99,10 @@ This has been tested with a Blackmagic Design ATEM Production Studio 4K. I do no
 
 ## ChangeLog
 
+### Version 2.1.1 - 2026-12-28:
+ - Fix: -n/--name option no longer crashes with IndexOutOfRangeException when given as the last argument
+ - Improved .gitignore and removed committed build artifacts from the repository
+
 ### Version 2.1.0 - 2020-10-06:
  - Add support for media clips
  - Built against Blackmagic Switcher SDK 8.5
